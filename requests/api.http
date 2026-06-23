@@ -1,0 +1,9 @@
+// make a req
+
+POST http://localhost:3000/api/url/shorten
+Content-Type: application/json
+
+//send the data 
+{
+    "longUrl": "https://github.com/Zoli97/DSA/blob/master/arraysProblem.js"
+}
